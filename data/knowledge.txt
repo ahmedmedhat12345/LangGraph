@@ -1,0 +1,5 @@
+NeuralNine is a YouTube channel focused on programming, AI, and software engineering tutorials.
+LangChain is a framework for building applications powered by large language models.
+LangGraph is part of the LangChain ecosystem and focuses on modeling agent workflows as stateful graphs.
+LangSmith is a platform for monitoring, tracing, and evaluating LLM applications.
+InMemoryVectorStore stores document embeddings in memory and uses cosine similarity via NumPy.
